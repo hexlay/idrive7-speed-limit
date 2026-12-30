@@ -12,6 +12,17 @@
         "rural": 90,
         "motorway": 110
       }
+    },
+    {
+      "id": "netherlands",
+      "name": "Netherlands",
+      "geofabrik": "europe/netherlands-latest.osm.pbf",
+      "defaults": {
+        "living": 15,
+        "urban": 50,
+        "rural": 80,
+        "motorway": 100
+      }
     }
   ]
 }
